@@ -4,7 +4,7 @@ import MediaPlayer
 import UIKit
 
 private func cmSeconds(_ t: CMTime) -> Double {
-    if t.isValid && !t.isIndefinite && !t.isInvalid {
+    if t.isValid && !t.isIndefinite {
         let s = CMTimeGetSeconds(t)
         if s.isFinite && s > 0 { return s }
     }
@@ -48,7 +48,7 @@ final class PlayerService: NSObject {
     var trackId: String { currentTrackId }
     var isPlayingNow: Bool { player.timeControlStatus == .playing }
     var positionSeconds: Double { cmSeconds(player.currentTime()) }
-    var durationSeconds: Double { cmSeconds(player.currentItem?.duration) }
+    var durationSeconds: Double { cmSeconds(player.currentItem?.duration ?? .invalid) }
 
     var volume: Float {
         get { player.volume }
