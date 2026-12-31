@@ -1,0 +1,311 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		94FF13632A9C0B6E285AA9D4 /* ApiRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0EDC4E258F3D08C89481E9 /* ApiRouter.swift */; };
+		846B9F8FC92ED99DAD2DDF5B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A35E13A2A3939396D58C8CDD /* AppDelegate.swift */; };
+		C1DABBD310B25492C66F1BDA /* Bridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD6383EAEB5D02FAFB659BD9 /* Bridge.swift */; };
+		5E19BF82A5D13007BDBE2C0E /* Database.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB19E1797B448877F9669ABC /* Database.swift */; };
+		7AC3109F6857B38B30624273 /* Downloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4DC5153FC4D531F9DD19120 /* Downloads.swift */; };
+		C1A0982F389CD66A3CD3F6F5 /* InnerTube.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E59C75E568E44500AAB1037 /* InnerTube.swift */; };
+		D98D81D0505C01A1353979F1 /* LocalHTTPServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1BF4CCD78B7534693D55D77 /* LocalHTTPServer.swift */; };
+		C3A1F9CC8354A19A257739DE /* LoginController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BCC93C5E990CA2616E51216 /* LoginController.swift */; };
+		17DEA351B81999D5DB4C3AA2 /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00CF4EFBFB2A6B6D6E342BD0 /* MainViewController.swift */; };
+		A139585D7CA7D1C452895AF0 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12B0AAA6DF94DB00BE328977 /* Player.swift */; };
+		5229C8C3201B440745517CFB /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7B1A6938AC3CF0C90093753 /* Settings.swift */; };
+		8F7590F109AD21AD9F6217A9 /* StreamResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E0383CB6455DBE7B5B67ED /* StreamResolver.swift */; };
+		689EAA1B1D3CA883FC2FF545 /* TonSchemeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B855E8189D36205ED421B5D0 /* TonSchemeHandler.swift */; };
+		28F18D0262A4A38DFEC6A6B4 /* WebAssets in Resources */ = {isa = PBXBuildFile; fileRef = 01638480610A48BB5CAA2AF8 /* WebAssets */; };
+		A3CD6776649921F658A843F7 /* libsqlite3.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 577FBD96738DEA261ED32B7D /* libsqlite3.tbd */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2F0EDC4E258F3D08C89481E9 /* ApiRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiRouter.swift; sourceTree = "<group>"; };
+		A35E13A2A3939396D58C8CDD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AD6383EAEB5D02FAFB659BD9 /* Bridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bridge.swift; sourceTree = "<group>"; };
+		EB19E1797B448877F9669ABC /* Database.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Database.swift; sourceTree = "<group>"; };
+		F4DC5153FC4D531F9DD19120 /* Downloads.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Downloads.swift; sourceTree = "<group>"; };
+		9E59C75E568E44500AAB1037 /* InnerTube.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InnerTube.swift; sourceTree = "<group>"; };
+		A1BF4CCD78B7534693D55D77 /* LocalHTTPServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalHTTPServer.swift; sourceTree = "<group>"; };
+		2BCC93C5E990CA2616E51216 /* LoginController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginController.swift; sourceTree = "<group>"; };
+		00CF4EFBFB2A6B6D6E342BD0 /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		12B0AAA6DF94DB00BE328977 /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		D7B1A6938AC3CF0C90093753 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		22E0383CB6455DBE7B5B67ED /* StreamResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamResolver.swift; sourceTree = "<group>"; };
+		B855E8189D36205ED421B5D0 /* TonSchemeHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TonSchemeHandler.swift; sourceTree = "<group>"; };
+		01638480610A48BB5CAA2AF8 /* WebAssets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = TonMusic/WebAssets; sourceTree = "<group>"; };
+		B15A13ACECE86FF5B996CE6C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = TonMusic/Info.plist; sourceTree = "<group>"; };
+		577FBD96738DEA261ED32B7D /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib"; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
+		F5BF48AA40CAD7891EB709FC /* TonMusic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TonMusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		424153ED3CD079DB4DB459AF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A3CD6776649921F658A843F7 /* libsqlite3.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		518DA81DB9B99529C0C0AEBE = {
+			isa = PBXGroup;
+			children = (
+				1507F349832A04790D3C1273 /* Sources */,
+				01638480610A48BB5CAA2AF8 /* WebAssets */,
+				B15A13ACECE86FF5B996CE6C /* Info.plist */,
+				649F037DD903349A9F8F2971 /* Frameworks */,
+				547D009064F7C3F13BEF3460 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1507F349832A04790D3C1273 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				2F0EDC4E258F3D08C89481E9 /* ApiRouter.swift */,
+				A35E13A2A3939396D58C8CDD /* AppDelegate.swift */,
+				AD6383EAEB5D02FAFB659BD9 /* Bridge.swift */,
+				EB19E1797B448877F9669ABC /* Database.swift */,
+				F4DC5153FC4D531F9DD19120 /* Downloads.swift */,
+				9E59C75E568E44500AAB1037 /* InnerTube.swift */,
+				A1BF4CCD78B7534693D55D77 /* LocalHTTPServer.swift */,
+				2BCC93C5E990CA2616E51216 /* LoginController.swift */,
+				00CF4EFBFB2A6B6D6E342BD0 /* MainViewController.swift */,
+				12B0AAA6DF94DB00BE328977 /* Player.swift */,
+				D7B1A6938AC3CF0C90093753 /* Settings.swift */,
+				22E0383CB6455DBE7B5B67ED /* StreamResolver.swift */,
+				B855E8189D36205ED421B5D0 /* TonSchemeHandler.swift */,
+			);
+			path = TonMusic/Sources;
+			sourceTree = "<group>";
+		};
+		649F037DD903349A9F8F2971 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				577FBD96738DEA261ED32B7D /* libsqlite3.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		547D009064F7C3F13BEF3460 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC /* TonMusic.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* TonMusic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2F62AAE534BA46EC59716F3 /* Build configuration list for PBXNativeTarget "TonMusic" */;
+			buildPhases = (
+				7A70D71C385290AF96BF1031 /* Sources */,
+				424153ED3CD079DB4DB459AF /* Frameworks */,
+				285BB1C1430063331E9F5DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TonMusic;
+			productName = TonMusic;
+			productReference = F5BF48AA40CAD7891EB709FC /* TonMusic.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "TonMusic" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				en,
+				Base,
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 547D009064F7C3F13BEF3460 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* TonMusic */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		285BB1C1430063331E9F5DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28F18D0262A4A38DFEC6A6B4 /* WebAssets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7A70D71C385290AF96BF1031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94FF13632A9C0B6E285AA9D4 /* ApiRouter.swift in Sources */,
+				846B9F8FC92ED99DAD2DDF5B /* AppDelegate.swift in Sources */,
+				C1DABBD310B25492C66F1BDA /* Bridge.swift in Sources */,
+				5E19BF82A5D13007BDBE2C0E /* Database.swift in Sources */,
+				7AC3109F6857B38B30624273 /* Downloads.swift in Sources */,
+				C1A0982F389CD66A3CD3F6F5 /* InnerTube.swift in Sources */,
+				D98D81D0505C01A1353979F1 /* LocalHTTPServer.swift in Sources */,
+				C3A1F9CC8354A19A257739DE /* LoginController.swift in Sources */,
+				17DEA351B81999D5DB4C3AA2 /* MainViewController.swift in Sources */,
+				A139585D7CA7D1C452895AF0 /* Player.swift in Sources */,
+				5229C8C3201B440745517CFB /* Settings.swift in Sources */,
+				8F7590F109AD21AD9F6217A9 /* StreamResolver.swift in Sources */,
+				689EAA1B1D3CA883FC2FF545 /* TonSchemeHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C19BB360D63F1BA9F02BAB59 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+									"DEBUG=1",
+									"$(inherited)",
+								);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		88A29AB70C762FCDF6D9A1D3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		331C5106741EE8E14B752D88 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TonMusic/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+								"$(inherited)",
+								"@executable_path/Frameworks",
+							);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.ton.player;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		256639833029BCA847F093AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TonMusic/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+								"$(inherited)",
+								"@executable_path/Frameworks",
+							);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.ton.player;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "TonMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C19BB360D63F1BA9F02BAB59 /* Debug */,
+				88A29AB70C762FCDF6D9A1D3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2F62AAE534BA46EC59716F3 /* Build configuration list for PBXNativeTarget "TonMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				331C5106741EE8E14B752D88 /* Debug */,
+				256639833029BCA847F093AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

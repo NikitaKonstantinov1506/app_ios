@@ -1,0 +1,33 @@
+name: TonMusic
+options:
+  bundleIdPrefix: app.ton
+  deploymentTarget:
+    iOS: "15.0"
+  developmentLanguage: ru
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+targets:
+  TonMusic:
+    type: application
+    platform: iOS
+    sources:
+      - path: TonMusic/Sources
+      - path: TonMusic/WebAssets
+        type: folder
+    info:
+      path: TonMusic/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.ton.player
+        PRODUCT_NAME: TonMusic
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: TonMusic/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+    dependencies:
+      - sdk: libsqlite3.tbd
