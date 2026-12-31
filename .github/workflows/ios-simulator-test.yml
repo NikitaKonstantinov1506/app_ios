@@ -1,0 +1,61 @@
+name: ios-simulator-test
+
+on:
+  push:
+    paths:
+      - 'TonMusic/**'
+      - '.github/workflows/ios-simulator-test.yml'
+  workflow_dispatch:
+
+jobs:
+  simulator:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build for iOS Simulator
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project TonMusic.xcodeproj \
+            -scheme TonMusic \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build_sim \
+            build
+
+      - name: Boot simulator
+        id: sim
+        run: |
+          UDID=$(xcrun simctl list devices available | grep -E "^\s+iPhone" | head -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
+          echo "UDID=$UDID"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+          find build_sim/Build/Products -maxdepth 2 -name "TonMusic.app" -type d
+
+      - name: Run smoke test (home + liked tabs)
+        run: |
+          set -x
+          UDID="${{ steps.sim.outputs.udid }}"
+          APP=$(find build_sim/Build/Products -maxdepth 2 -name "TonMusic.app" -type d | head -1)
+          xcrun simctl install "$UDID" "$APP"
+          SIMCTL_CHILD_TON_TEST=1 xcrun simctl launch "$UDID" app.ton.player
+          sleep 16
+          xcrun simctl io "$UDID" screenshot home.png
+          xcrun simctl terminate "$UDID" app.ton.player || true
+          SIMCTL_CHILD_TON_TEST=1 SIMCTL_CHILD_TON_TEST_JS="document.querySelector('.tab[data-tab=liked]').click(); 'ok'" xcrun simctl launch "$UDID" app.ton.player
+          sleep 16
+          xcrun simctl io "$UDID" screenshot liked.png
+          xcrun simctl spawn "$UDID" log show --last 3m --style compact --predicate 'process == "TonMusic"' > sim_log.txt || true
+          grep -a "TonDiag" sim_log.txt | tail -5 || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: simulator-result
+          path: |
+            home.png
+            liked.png
+            sim_log.txt
+          if-no-files-found: warn
