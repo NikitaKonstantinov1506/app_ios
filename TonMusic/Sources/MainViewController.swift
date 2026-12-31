@@ -117,6 +117,25 @@ final class MainViewController: UIViewController, WKUIDelegate, WKNavigationDele
         if p.isPlayingNow {
             bridge.evalJS("window.__nativeAudioEvent&&window.__nativeAudioEvent('playing',\(p.positionSeconds),\(p.durationSeconds),\(jsQuote(p.trackId)));")
         }
+        runTestHooksIfNeeded()
+    }
+
+    /// Хуки для автотеста в симуляторе (включаются только переменной окружения TON_TEST=1).
+    private func runTestHooksIfNeeded() {
+        let env = ProcessInfo.processInfo.environment
+        guard env["TON_TEST"] == "1" else { return }
+        let js = env["TON_TEST_JS"]
+        DispatchQueue.main.asyncAfter(deadline: .now() + 6) { [weak self] in
+            guard let self = self, let js = js, !js.isEmpty else { return }
+            self.webView.evaluateJavaScript(js, completionHandler: nil)
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 12) { [weak self] in
+            guard let self = self else { return }
+            let diag = "JSON.stringify({ready:document.readyState,title:document.title,tabs:document.querySelectorAll('.tabbar .tab').length,active:((document.querySelector('.view.active')||{}).id||''),androidPlayer:typeof window.AndroidPlayer,toast:((document.querySelector('#toast')||{}).textContent||''),rails:((document.querySelector('#rails')||{}).innerText||'').replace(/\\s+/g,' ').slice(0,240),liked:((document.querySelector('#likedList')||{}).innerText||'').replace(/\\s+/g,' ').slice(0,160),homeTitle:((document.querySelector('#homeTitle')||{}).textContent||'')})"
+            self.webView.evaluateJavaScript(diag) { res, err in
+                NSLog("TonDiag: %@ %@", String(describing: res ?? "nil"), String(describing: err ?? ""))
+            }
+        }
     }
 
     func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
